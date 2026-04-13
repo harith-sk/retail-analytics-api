@@ -95,12 +95,12 @@ Your API is now running at `http://127.0.0.1:8000`. You can view the automated S
 ### Analytics Queries `/analytics` *(🔒 JWT Required)*
 | Method | Endpoint | Description | Algorithm Used |
 |--------|----------|-------------|----------------|
-| `GET` | `/analytics/top-products` | Get top K products | $O(N \log K)$ Heap Queue |
+| `GET` | `/analytics/top-products` | Get top K products | `O(N log K)` Heap Queue |
 | `GET` | `/analytics/revenue-by-category` | Summation of category income | Pandas Merging |
-| `GET` | `/analytics/stock-alerts` | Identify items beneath threshold | $O(N)$ Iteration |
-| `GET` | `/analytics/sales-trends`| Get Moving Averages | $O(N)$ Sliding Window |
-| `GET` | `/analytics/related-products`| Get Co-Occurrence map | $O(V+E)$ BFS Graph Search |
-| `GET` | `/analytics/categories/tree`| Get nested hierarchy | $O(V+E)$ DFS Tree Traversal |
+| `GET` | `/analytics/stock-alerts` | Identify items beneath threshold | `O(N)` Iteration |
+| `GET` | `/analytics/sales-trends`| Get Moving Averages | `O(N)` Sliding Window |
+| `GET` | `/analytics/related-products`| Get Co-Occurrence map | `O(V+E)` BFS Graph Search |
+| `GET` | `/analytics/categories/tree`| Get nested hierarchy | `O(V+E)` DFS Tree Traversal |
 
 ---
 
