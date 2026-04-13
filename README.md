@@ -22,7 +22,7 @@ graph TD
     Client -->|HTTP Request| Middleware
     Middleware -->|Generates correlation_id| Auth
     Auth -->|Validates Token| FastAPI
-    FastAPI -->|O(N) / O(log N) Queries| DataStore
+    FastAPI -->|"O(N) / O(log N) Queries"| DataStore
     DataStore -->|JSON Response| FastAPI
     FastAPI -->|Response| Middleware
     Middleware -->|Logs stats| Client
