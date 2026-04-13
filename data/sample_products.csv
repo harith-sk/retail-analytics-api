@@ -1,0 +1,11 @@
+sku,name,category,parent_category,price,cost
+ELEC001,iPhone 14 Pro,Smartphones,Electronics,999.99,700.00
+ELEC002,Samsung Galaxy S23,Smartphones,Electronics,899.99,650.00
+ELEC003,MacBook Pro 14,Laptops,Electronics,1999.99,1400.00
+HOME001,Dyson Vacuum V15,Vacuum Cleaners,Home Appliances,649.99,450.00
+HOME002,Instant Pot Duo,Kitchen Appliances,Home Appliances,89.99,50.00
+FASH001,Nike Air Max,Athletic Shoes,Fashion,129.99,60.00
+FASH002,Levi's 501 Jeans,Casual Wear,Fashion,69.99,30.00
+BOOK001,Atomic Habits,Self-Help,Books,16.99,8.00
+BOOK002,Think Again,Business,Books,18.99,9.00
+FOOD001,Organic Coffee Beans,Beverages,Food,24.99,12.00

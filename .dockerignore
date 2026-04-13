@@ -1,0 +1,25 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment files (Keep secrets safe!)
+.env
+
+# Testing & Logs
+.pytest_cache/
+tests/
+logs/
+*.log
+
+# Git
+.git/
+.gitignore
+
+# Postman
+*.postman_collection.json
